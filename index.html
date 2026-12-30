@@ -7,7 +7,7 @@
 <meta property="og:type" content="website"><meta property="og:title" content="踏云杯"><meta property="og:description" content="3 对 3 醒狮足球，单人或和朋友联机，手机打开就能玩"><meta property="og:image" content="https://yyt56.github.io/tayun/img/share.jpg"><meta property="og:url" content="https://yyt56.github.io/tayun/"><meta name="twitter:card" content="summary_large_image">
 <title>踏云杯</title>
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
-<link rel="stylesheet" href="css/ui.css?v=046c9a17"><link rel="modulepreload" href="js/app.js?v=046c9a17"><link rel="preload" as="fetch" crossorigin href="data/heroes.js?v=046c9a17"><link rel="preload" as="fetch" crossorigin href="data/env.js?v=046c9a17">
+<link rel="stylesheet" href="css/ui.css?v=3999c154"><link rel="modulepreload" href="js/app.js?v=3999c154"><link rel="preload" as="fetch" crossorigin href="data/heroes.js?v=3999c154"><link rel="preload" as="fetch" crossorigin href="data/env.js?v=3999c154">
 </head>
 <body>
 <div id="app">
@@ -17,9 +17,11 @@
     <section id="title" class="scr">
       <header class="brand"><h1 class="logo"><span>踏云杯</span></h1><p class="sub">3v3 醒狮足球，先进四球者胜</p></header>
       <label class="nick ui-hit">昵称<input id="nick" maxlength="8" autocomplete="off" spellcheck="false"></label>
+      <button class="fsb ui-hit" data-t="1" hidden></button>
       <nav class="ui-hit"><button class="btn big red" id="bSolo"><span>单人开踢</span></button><button class="btn big" id="bNet"><span>和朋友联机</span></button><button class="btn sm ghost" id="bHow"><span>玩法</span></button><button class="btn sm ghost" id="bSet"><span>设置</span></button></nav>
     </section>
     <section id="room" class="scr">
+      <button class="fsb ui-hit" hidden></button>
       <aside class="teams ui-hit"><div class="code" id="codeBox"></div><div class="team a"><h3>沧澜 · 蓝队</h3><ol id="slA"></ol></div><div class="team b"><h3>赤焰 · 红队</h3><ol id="slB"></ol></div><div class="cfg" id="cfg"></div></aside>
       <aside class="info ui-hit"><p class="role" id="hRole"></p><h2 id="hName"></h2><p class="ttl" id="hTitle"></p><dl id="hSk"></dl><div class="stats" id="hStat"></div></aside>
       <footer class="ui-hit"><button class="btn sm ghost" id="bBack"><span>返回</span></button><div class="picks" id="picks" role="listbox" aria-label="选择英雄"></div><button class="btn big red" id="bGo"><span>开始比赛</span></button></footer>
@@ -28,7 +30,7 @@
       <div id="tags"></div>
       <div id="sb"><div class="tm a"><b id="tnA"></b><i id="pipA"></i></div><strong class="n a" id="scA">0</strong><div class="clk"><span id="clk">6:00</span><small id="clkS"></small></div><strong class="n b" id="scB">0</strong><div class="tm b"><b id="tnB"></b><i id="pipB"></i></div></div>
       <canvas id="map" width="264" height="160" aria-label="小地图"></canvas>
-      <div id="corner" class="ui-hit"><span id="ping"></span><button id="bMenu" aria-label="菜单"><svg viewBox="0 0 24 24"><path d="M4 6.5h16M4 12h16M4 17.5h16"/></svg></button></div>
+      <div id="corner" class="ui-hit"><span id="ping"></span><button id="bFs" class="fsb" hidden></button><button id="bMenu" aria-label="菜单"><svg viewBox="0 0 24 24"><path d="M4 6.5h16M4 12h16M4 17.5h16"/></svg></button></div>
       <div id="feed"></div><div id="toast"></div><div id="hint"></div>
       <div id="joy"><i></i></div>
       <div id="skills"></div>
@@ -42,7 +44,7 @@
     <div id="modal" class="ui-hit"><div class="card"><button class="x" id="mX" aria-label="关闭">×</button><div id="mBody"></div></div></div>
   </div>
 </div>
-<script>window.PEER_OPT={config:{iceServers:[{urls:["stun:stun.cloudflare.com:3478","stun:stun.miwifi.com:3478","stun:stun.l.google.com:19302"]}],sdpSemantics:"unified-plan"}};window.SITE_V="046c9a17"</script>
-<script type="module" src="js/app.js?v=046c9a17"></script>
+<script>window.PEER_OPT={config:{iceServers:[{urls:["stun:stun.cloudflare.com:3478","stun:stun.miwifi.com:3478","stun:stun.l.google.com:19302"]}],sdpSemantics:"unified-plan"}};window.SITE_V="3999c154"</script>
+<script type="module" src="js/app.js?v=3999c154"></script>
 </body>
 </html>
