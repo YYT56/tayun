@@ -1,4 +1,4 @@
-@font-face{font-family:Head;src:url(../fonts/head.woff2?v=000bfa2e) format("woff2");font-display:swap}
+@font-face{font-family:Head;src:url(../fonts/head.woff2?v=9c06bcd1) format("woff2");font-display:swap}
 :root{--ink:#17234d;--ink2:#31427f;--cream:#fff3d8;--paper:#fffaf0;--red:#ea4630;--redD:#b52a1a;--gold:#ffc83e;--goldD:#d98f10;--teal:#1fa79b;--A:#3f8cff;--Ad:#1c57bd;--B:#ff5247;--Bd:#b92820;--s:1;color-scheme:light}
 *{box-sizing:border-box;min-width:0;margin:0;-webkit-tap-highlight-color:transparent}
 html,body{height:100%;overflow:hidden;background:#8fc3ee;overscroll-behavior:none;position:fixed;inset:0;width:100%}
