@@ -1,0 +1,25 @@
+{
+ "name": "踏云杯",
+ "short_name": "踏云杯",
+ "description": "3v3 醒狮足球，单人或和朋友联机",
+ "start_url": "./",
+ "scope": "./",
+ "display": "fullscreen",
+ "orientation": "landscape",
+ "background_color": "#5fb0f0",
+ "theme_color": "#17234d",
+ "icons": [
+  {
+   "src": "img/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "img/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
